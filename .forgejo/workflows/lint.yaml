@@ -13,7 +13,7 @@ jobs:
     env:
       UV_CACHE_DIR: /tmp/.uv-cache
     container:
-      image: codeberg.org/margau/buildenv-uv:0.13.13@sha256:3fd54f3fdaa9ef91936aaafd33561eb6e462eb11c1aa4d2b35718846e41fac99
+      image: codeberg.org/margau/buildenv-uv:0.13.13@sha256:686b694ffd142f5ba9709ee687d57c302af2084954d8504264dcda3e2e88af17
 
     steps:
       - uses: https://code.forgejo.org/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
