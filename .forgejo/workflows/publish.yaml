@@ -16,7 +16,7 @@ jobs:
     env:
       UV_CACHE_DIR: /tmp/.uv-cache
     container:
-      image: codeberg.org/margau/buildenv-uv:0.13.13@sha256:686b694ffd142f5ba9709ee687d57c302af2084954d8504264dcda3e2e88af17
+      image: codeberg.org/margau/buildenv-uv:0.13.13@sha256:0c98a3ee489a98c933c85ba313862618a2faacf1337c91b64b75f471ea537459
     
     steps:
       - uses: https://code.forgejo.org/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -67,7 +67,7 @@ jobs:
     name: "Draft Release Notes"
     runs-on: docker
     container:
-      image: codeberg.org/margau/buildenv-uv:0.13.13@sha256:686b694ffd142f5ba9709ee687d57c302af2084954d8504264dcda3e2e88af17
+      image: codeberg.org/margau/buildenv-uv:0.13.13@sha256:0c98a3ee489a98c933c85ba313862618a2faacf1337c91b64b75f471ea537459
     
     steps:
       - uses: https://code.forgejo.org/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
