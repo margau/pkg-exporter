@@ -15,3 +15,5 @@ pypi_publish: true
 pypi_publish_dev: true
 scripts:
     pkg-exporter: pkg_exporter.textfile:main
+
+#copier updated
