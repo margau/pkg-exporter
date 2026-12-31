@@ -32,10 +32,10 @@ pkg-exporter = "pkg_exporter.textfile:main"
 
 [dependency-groups]
 dev = [
-  "ruff==0.17.7",
-  "pylint==4.2.0",
+  "ruff==0.17.8",
+  "pylint==4.2.1",
   "pytest==9.2.0",
-  "coverage==7.18.0",
+  "coverage==7.18.1",
   # end of copier-managed dependencies
 ]
 
